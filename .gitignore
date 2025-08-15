@@ -1,0 +1,15 @@
+
+# Ignore common names for virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Other system-specific files to ignore
+.DS_Store
+
