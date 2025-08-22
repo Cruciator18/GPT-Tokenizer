@@ -13,3 +13,7 @@ __pycache__/
 # Other system-specific files to ignore
 .DS_Store
 
+.encoder.json
+
+.vocab.bpe
+
